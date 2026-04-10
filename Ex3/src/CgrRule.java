@@ -1,0 +1,11 @@
+public class CgrRule implements EligibilityRule {
+    @Override
+    public boolean check(StudentProfile s) {
+        return s.cgr >= 8.0;
+    }
+
+    @Override
+    public String getReason() {
+        return "CGR below 8.0";
+    }
+}
